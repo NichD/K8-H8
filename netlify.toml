@@ -1,0 +1,22 @@
+[build]
+  command = "npm run build"
+  publish = "src"
+
+[functions]
+  directory = "api"
+
+
+[[redirects]]
+  from = "/api/claim"
+  to = "/.netlify/functions/claim"
+  status = 200
+
+[[redirects]]
+  from = "/api/verify"
+  to = "/.netlify/functions/verify"
+  status = 200
+
+[[redirects]]
+  from = "/api/health"
+  to = "/.netlify/functions/health"
+  status = 200

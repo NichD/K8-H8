@@ -1,0 +1,14 @@
+{
+  "name": "k8-h8",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "npx tailwindcss -i ./src/styles.css -o ./dist/styles.css --minify",
+    "test": "deno test --allow-read --allow-env tests/"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.10",
+    "postcss": "^8.4.40",
+    "autoprefixer": "^10.4.20"
+  }
+}

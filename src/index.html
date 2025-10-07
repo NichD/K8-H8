@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>K8/H8 — Trick or Truth</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-orange-50 text-gray-900 font-sans p-6">
+  <div class="max-w-lg mx-auto bg-white rounded-xl shadow p-6 text-center">
+    <h1 class="text-2xl font-bold mb-2">🎃 K8/H8 — Trick or Truth</h1>
+    <p id="status">Checking your candy code…</p>
+    <p id="reveal" class="text-3xl font-semibold my-4 hidden"></p>
+
+    <form id="claimForm" class="hidden space-y-4">
+      <div>
+        <label>Parent email or phone<br>
+          <input id="contact" required class="border rounded px-2 py-1 w-full">
+        </label>
+      </div>
+      <label class="block">
+        <input type="checkbox" id="consent" required>
+        I’m a parent/guardian and consent to prize contact.
+      </label>
+      <button class="bg-black text-white px-4 py-2 rounded">Claim Prize</button>
+      <p class="text-xs text-gray-500">One code per candy. Contact used only for prize notice.</p>
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
